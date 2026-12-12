@@ -4,7 +4,7 @@
 ![Language: C++17](https://img.shields.io/badge/Language-C%2B%2B17-blue.svg)
 ![CI](https://github.com/byteshiftlabs/gbglow/actions/workflows/ci.yml/badge.svg)
 
-A Game Boy emulator written in C++17, with a built-in debugger.
+A Game Boy emulator written in C++17, with a built-in debugger and game controller support.
 
 ## Quick start
 
@@ -29,8 +29,11 @@ cd gbglow
 | Open ROM / Reset | `Ctrl+O` / `Ctrl+R` |
 | Pause / Mute / Fast-forward | `P` / `M` / hold `Space` |
 | Debugger / Screenshot / Exit | `F11` / `F12` / `Esc` |
+| Debugger open: continue or pause / step over | `F5` / `F10` |
 
-Button bindings live in `config/keybindings.conf`.
+While the debugger is open, `F5` does not save state.
+
+Rebind the game buttons from the Input menu; bindings are saved to `~/.config/gbglow/keybindings.conf`.
 
 ## Supported cartridges
 
