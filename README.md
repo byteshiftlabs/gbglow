@@ -33,7 +33,7 @@ cd gbglow
 
 While the debugger is open, `F5` does not save state.
 
-Rebind the game buttons from the Input menu; bindings are saved to `~/.config/gbglow/keybindings.conf`.
+Rebind the game buttons from Input → Configure Controller…; bindings are saved to `~/.config/gbglow/keybindings.conf`.
 
 ## Supported cartridges
 
