@@ -30,7 +30,7 @@ cd gbglow
 | Pause / Mute / Fast-forward | `P` / `M` / hold `Space` |
 | Debugger / Screenshot / Exit | `F11` / `F12` / `Esc` |
 
-Button bindings live in `config/keybindings.conf`.
+Rebind the game buttons from the Input menu; bindings are saved to `~/.config/gbglow/keybindings.conf`.
 
 ## Supported cartridges
 
